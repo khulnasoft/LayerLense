@@ -1,0 +1,3 @@
+services:
+  LayerLens:
+    image: ${DESKTOP_PLUGIN_IMAGE}
